@@ -1,0 +1,21 @@
+clinic_id,clinic_name,city,specialization
+C001,Synthetic Clinic 001,Bengaluru,General Medicine
+C002,Synthetic Clinic 002,Hyderabad,Dermatology
+C003,Synthetic Clinic 003,Pune,Pediatrics
+C004,Synthetic Clinic 004,Bengaluru,Orthopedics
+C005,Synthetic Clinic 005,Chennai,Dermatology
+C006,Synthetic Clinic 006,Hyderabad,Pediatrics
+C007,Synthetic Clinic 007,Chennai,Dermatology
+C008,Synthetic Clinic 008,Hyderabad,General Medicine
+C009,Synthetic Clinic 009,Hyderabad,General Medicine
+C010,Synthetic Clinic 010,Pune,Cardiology
+C011,Synthetic Clinic 011,Pune,General Medicine
+C012,Synthetic Clinic 012,Chennai,Orthopedics
+C013,Synthetic Clinic 013,Bengaluru,Pediatrics
+C014,Synthetic Clinic 014,Chennai,Orthopedics
+C015,Synthetic Clinic 015,Hyderabad,Cardiology
+C016,Synthetic Clinic 016,Chennai,Pediatrics
+C017,Synthetic Clinic 017,Hyderabad,General Medicine
+C018,Synthetic Clinic 018,Hyderabad,Cardiology
+C019,Synthetic Clinic 019,Hyderabad,Dermatology
+C020,Synthetic Clinic 020,Bengaluru,Orthopedics
